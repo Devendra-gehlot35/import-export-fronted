@@ -144,7 +144,7 @@ export default function SettingsPage() {
 
     setTaxSettings(updated);
     saveStoredTaxSettings(updated);
-    updateSettingsApi({ defaultTaxRate: rateNum }).catch(() => {});
+    updateSettingsApi({ defaultTaxRate: rateNum }).catch(() => { });
     showToast(`Default tax rate set to ${rateNum}% for all new invoices.`);
   };
 
@@ -167,7 +167,7 @@ export default function SettingsPage() {
     setManualRateInput(String(target.rate));
     setTaxSettings(updated);
     saveStoredTaxSettings(updated);
-    updateSettingsApi({ defaultTaxRate: target.rate }).catch(() => {});
+    updateSettingsApi({ defaultTaxRate: target.rate }).catch(() => { });
     showToast(`"${target.name}" is now the default tax rate.`);
   };
 
@@ -499,11 +499,10 @@ export default function SettingsPage() {
         <button
           type="button"
           onClick={() => setActiveTab("tax")}
-          className={`flex items-center gap-2 border-b-2 px-4 py-2.5 transition ${
-            activeTab === "tax"
-              ? "border-[var(--primary)] text-[var(--primary)] font-semibold"
-              : "border-transparent text-[var(--muted)] hover:text-slate-800"
-          }`}
+          className={`flex items-center gap-2 border-b-2 px-4 py-2.5 transition ${activeTab === "tax"
+            ? "border-[var(--primary)] text-[var(--primary)] font-semibold"
+            : "border-transparent text-[var(--muted)] hover:text-slate-800"
+            }`}
         >
           <Percent size={14} />
           <span>Sales Tax & Slabs</span>
@@ -515,11 +514,10 @@ export default function SettingsPage() {
         <button
           type="button"
           onClick={() => setActiveTab("company")}
-          className={`flex items-center gap-2 border-b-2 px-4 py-2.5 transition ${
-            activeTab === "company"
-              ? "border-[var(--primary)] text-[var(--primary)] font-semibold"
-              : "border-transparent text-[var(--muted)] hover:text-slate-800"
-          }`}
+          className={`flex items-center gap-2 border-b-2 px-4 py-2.5 transition ${activeTab === "company"
+            ? "border-[var(--primary)] text-[var(--primary)] font-semibold"
+            : "border-transparent text-[var(--muted)] hover:text-slate-800"
+            }`}
         >
           <Building2 size={14} />
           <span>Company Profile & Logo</span>
@@ -528,11 +526,10 @@ export default function SettingsPage() {
         <button
           type="button"
           onClick={() => setActiveTab("payment")}
-          className={`flex items-center gap-2 border-b-2 px-4 py-2.5 transition ${
-            activeTab === "payment"
-              ? "border-[var(--primary)] text-[var(--primary)] font-semibold"
-              : "border-transparent text-[var(--muted)] hover:text-slate-800"
-          }`}
+          className={`flex items-center gap-2 border-b-2 px-4 py-2.5 transition ${activeTab === "payment"
+            ? "border-[var(--primary)] text-[var(--primary)] font-semibold"
+            : "border-transparent text-[var(--muted)] hover:text-slate-800"
+            }`}
         >
           <CreditCard size={14} />
           <span>Payment Terms</span>
@@ -697,11 +694,10 @@ export default function SettingsPage() {
                           saveStoredTaxSettings(updated);
                           showToast(`Set default tax to ${preset.rate}%`);
                         }}
-                        className={`rounded-lg border px-2.5 py-1 text-xs! transition ${
-                          isCurrent
-                            ? "border-[var(--primary)] bg-emerald-50 text-[var(--primary)] font-bold shadow-2xs"
-                            : "border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100"
-                        }`}
+                        className={`rounded-lg border px-2.5 py-1 text-xs! transition ${isCurrent
+                          ? "border-[var(--primary)] bg-emerald-50 text-[var(--primary)] font-bold shadow-2xs"
+                          : "border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100"
+                          }`}
                       >
                         {preset.label}
                       </button>
@@ -719,18 +715,16 @@ export default function SettingsPage() {
                   <button
                     type="button"
                     onClick={() => handleToggleMode("EXCLUSIVE")}
-                    className={`flex items-start gap-2.5 rounded-xl border p-2.5 text-left transition ${
-                      taxSettings.taxCalculationMode === "EXCLUSIVE"
-                        ? "border-[var(--primary)] bg-emerald-50/40 shadow-2xs"
-                        : "border-slate-200 bg-white hover:bg-slate-50"
-                    }`}
+                    className={`flex items-start gap-2.5 rounded-xl border p-2.5 text-left transition ${taxSettings.taxCalculationMode === "EXCLUSIVE"
+                      ? "border-[var(--primary)] bg-emerald-50/40 shadow-2xs"
+                      : "border-slate-200 bg-white hover:bg-slate-50"
+                      }`}
                   >
                     <div
-                      className={`mt-0.5 flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded-full border ${
-                        taxSettings.taxCalculationMode === "EXCLUSIVE"
-                          ? "border-[var(--primary)] bg-[var(--primary)]"
-                          : "border-slate-400"
-                      }`}
+                      className={`mt-0.5 flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded-full border ${taxSettings.taxCalculationMode === "EXCLUSIVE"
+                        ? "border-[var(--primary)] bg-[var(--primary)]"
+                        : "border-slate-400"
+                        }`}
                     >
                       {taxSettings.taxCalculationMode === "EXCLUSIVE" && (
                         <div className="h-1.5 w-1.5 rounded-full bg-white" />
@@ -749,18 +743,16 @@ export default function SettingsPage() {
                   <button
                     type="button"
                     onClick={() => handleToggleMode("INCLUSIVE")}
-                    className={`flex items-start gap-2.5 rounded-xl border p-2.5 text-left transition ${
-                      taxSettings.taxCalculationMode === "INCLUSIVE"
-                        ? "border-[var(--primary)] bg-emerald-50/40 shadow-2xs"
-                        : "border-slate-200 bg-white hover:bg-slate-50"
-                    }`}
+                    className={`flex items-start gap-2.5 rounded-xl border p-2.5 text-left transition ${taxSettings.taxCalculationMode === "INCLUSIVE"
+                      ? "border-[var(--primary)] bg-emerald-50/40 shadow-2xs"
+                      : "border-slate-200 bg-white hover:bg-slate-50"
+                      }`}
                   >
                     <div
-                      className={`mt-0.5 flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded-full border ${
-                        taxSettings.taxCalculationMode === "INCLUSIVE"
-                          ? "border-[var(--primary)] bg-[var(--primary)]"
-                          : "border-slate-400"
-                      }`}
+                      className={`mt-0.5 flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded-full border ${taxSettings.taxCalculationMode === "INCLUSIVE"
+                        ? "border-[var(--primary)] bg-[var(--primary)]"
+                        : "border-slate-400"
+                        }`}
                     >
                       {taxSettings.taxCalculationMode === "INCLUSIVE" && (
                         <div className="h-1.5 w-1.5 rounded-full bg-white" />
@@ -876,9 +868,8 @@ export default function SettingsPage() {
                     return (
                       <tr
                         key={slab.id}
-                        className={`transition hover:bg-slate-50/70 ${
-                          isDefault ? "bg-emerald-50/25" : ""
-                        }`}
+                        className={`transition hover:bg-slate-50/70 ${isDefault ? "bg-emerald-50/25" : ""
+                          }`}
                       >
                         <td className="px-5 py-3 font-semibold text-slate-900">
                           <div className="flex items-center gap-2">
@@ -988,11 +979,10 @@ export default function SettingsPage() {
                 onDragLeave={() => setIsDraggingLogo(false)}
                 onDrop={handleLogoDrop}
                 onClick={() => logoInputRef.current?.click()}
-                className={`relative flex flex-col items-center justify-center rounded-2xl border-2 border-dashed p-6 cursor-pointer transition ${
-                  isDraggingLogo
-                    ? "border-sky-400 bg-sky-50/60 scale-[1.01]"
-                    : "border-sky-200 bg-sky-50/20 hover:border-sky-400 hover:bg-sky-50/40"
-                }`}
+                className={`relative flex flex-col items-center justify-center rounded-2xl border-2 border-dashed p-6 cursor-pointer transition ${isDraggingLogo
+                  ? "border-sky-400 bg-sky-50/60 scale-[1.01]"
+                  : "border-sky-200 bg-sky-50/20 hover:border-sky-400 hover:bg-sky-50/40"
+                  }`}
                 title="Click or Drag & Drop"
               >
                 {profile.logoUrl ? (
@@ -1148,9 +1138,8 @@ export default function SettingsPage() {
                     return (
                       <tr
                         key={term.id}
-                        className={`transition hover:bg-slate-50/70 ${
-                          isDefault ? "bg-emerald-50/25" : ""
-                        }`}
+                        className={`transition hover:bg-slate-50/70 ${isDefault ? "bg-emerald-50/25" : ""
+                          }`}
                       >
                         <td className="px-5 py-3 font-semibold text-slate-900">
                           <div className="flex items-center gap-2">

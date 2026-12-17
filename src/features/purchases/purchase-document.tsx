@@ -194,13 +194,12 @@ export function PurchaseDocument({ purchase }: PurchaseDocumentProps) {
                 </td>
                 <td className="py-2 text-center font-medium">
                   <span
-                    className={`inline-flex rounded px-1.5 py-0.5 text-[10px] font-semibold ${
-                      item.receivedQuantity >= item.quantity
-                        ? "bg-emerald-50 text-emerald-800"
-                        : item.receivedQuantity > 0
+                    className={`inline-flex rounded px-1.5 py-0.5 text-[10px] font-semibold ${item.receivedQuantity >= item.quantity
+                      ? "bg-emerald-50 text-emerald-800"
+                      : item.receivedQuantity > 0
                         ? "bg-blue-50 text-blue-800"
                         : "bg-slate-100 text-slate-600"
-                    }`}
+                      }`}
                   >
                     {item.receivedQuantity} / {item.quantity}
                   </span>
@@ -310,9 +309,8 @@ export function PurchaseDocument({ purchase }: PurchaseDocumentProps) {
           <div className="flex justify-between sm:justify-end sm:gap-10 font-bold text-xs">
             <span className="text-slate-700">Balance Due:</span>
             <span
-              className={`font-mono ${
-                purchase.balanceDue > 0 ? "text-amber-800" : "text-emerald-800"
-              }`}
+              className={`font-mono ${purchase.balanceDue > 0 ? "text-amber-800" : "text-emerald-800"
+                }`}
             >
               ${purchase.balanceDue.toFixed(2)}
             </span>

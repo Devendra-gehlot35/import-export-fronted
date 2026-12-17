@@ -176,7 +176,7 @@ export function ProductBulkUploadModal({
           setSelectedWarehouseId(res.data[0].id);
         }
       })
-      .catch(() => {});
+      .catch(() => { });
   }, [isOpen]);
 
   const resetState = () => {
@@ -253,42 +253,42 @@ export function ProductBulkUploadModal({
 
         const salesChannels = channelsRaw
           ? channelsRaw
-              .split(",")
-              .map((ch) => ch.trim())
-              .filter(Boolean)
-              .map((entry) => {
-                const colonIdx = entry.indexOf(":");
-                if (colonIdx > 0) {
-                  const platform = entry.slice(0, colonIdx).trim();
-                  const parsedChannelPrice = Number(entry.slice(colonIdx + 1).trim());
-                  return {
-                    platform,
-                    sku,
-                    sellingPrice:
-                      !isNaN(parsedChannelPrice) && parsedChannelPrice >= 0
-                        ? parsedChannelPrice
-                        : isNaN(sellingPrice)
+            .split(",")
+            .map((ch) => ch.trim())
+            .filter(Boolean)
+            .map((entry) => {
+              const colonIdx = entry.indexOf(":");
+              if (colonIdx > 0) {
+                const platform = entry.slice(0, colonIdx).trim();
+                const parsedChannelPrice = Number(entry.slice(colonIdx + 1).trim());
+                return {
+                  platform,
+                  sku,
+                  sellingPrice:
+                    !isNaN(parsedChannelPrice) && parsedChannelPrice >= 0
+                      ? parsedChannelPrice
+                      : isNaN(sellingPrice)
                         ? 0
                         : sellingPrice,
-                    status: "ACTIVE",
-                  };
-                }
-                return {
-                  platform: entry,
-                  sku,
-                  sellingPrice: isNaN(sellingPrice) ? 0 : sellingPrice,
                   status: "ACTIVE",
                 };
-              })
+              }
+              return {
+                platform: entry,
+                sku,
+                sellingPrice: isNaN(sellingPrice) ? 0 : sellingPrice,
+                status: "ACTIVE",
+              };
+            })
           : [];
 
         const matchedCat = categoryRaw
           ? categories.find(
-              (c) => c.code.toLowerCase() === categoryRaw.toLowerCase()
-            ) ||
-            categories.find(
-              (c) => c.name.toLowerCase() === categoryRaw.toLowerCase()
-            )
+            (c) => c.code.toLowerCase() === categoryRaw.toLowerCase()
+          ) ||
+          categories.find(
+            (c) => c.name.toLowerCase() === categoryRaw.toLowerCase()
+          )
           : undefined;
 
         let error: string | undefined;

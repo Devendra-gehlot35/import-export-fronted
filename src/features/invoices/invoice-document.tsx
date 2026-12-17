@@ -216,9 +216,8 @@ export function InvoiceDocument({ invoice }: InvoiceDocumentProps) {
           <div className="flex justify-between sm:justify-end sm:gap-10 font-bold text-xs">
             <span className="text-slate-700">Balance Due:</span>
             <span
-              className={`font-mono ${
-                invoice.balanceDue > 0 ? "text-amber-800" : "text-emerald-800"
-              }`}
+              className={`font-mono ${invoice.balanceDue > 0 ? "text-amber-800" : "text-emerald-800"
+                }`}
             >
               ${invoice.balanceDue.toFixed(2)}
             </span>

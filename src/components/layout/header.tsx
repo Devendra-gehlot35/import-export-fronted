@@ -114,8 +114,8 @@ export function Header({
               onClick={() => setIsDropdownOpen((prev) => !prev)}
               aria-expanded={isDropdownOpen}
               className={`flex items-center gap-2 rounded-xl p-1.5 transition sm:px-2 ${isDropdownOpen
-                  ? "bg-[var(--muted-background)] ring-1 ring-[var(--border)]"
-                  : "hover:bg-[var(--muted-background)]"
+                ? "bg-[var(--muted-background)] ring-1 ring-[var(--border)]"
+                : "hover:bg-[var(--muted-background)]"
                 }`}
             >
               <div className="flex h-9 w-9 items-center justify-center rounded-full bg-[var(--primary-light)] text-sm font-bold text-[var(--primary)] shadow-2xs">

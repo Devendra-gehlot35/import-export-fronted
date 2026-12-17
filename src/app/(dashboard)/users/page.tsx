@@ -506,17 +506,15 @@ export default function UserManagementPage() {
                         <button
                           type="button"
                           onClick={() => handleToggleStatus(user.id)}
-                          className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-xs font-medium transition ${
-                            user.status === "ACTIVE"
-                              ? "border-emerald-200 bg-emerald-50 text-emerald-800 hover:bg-emerald-100"
-                              : "border-slate-200 bg-slate-100 text-slate-600 hover:bg-slate-200"
-                          }`}
+                          className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-xs font-medium transition ${user.status === "ACTIVE"
+                            ? "border-emerald-200 bg-emerald-50 text-emerald-800 hover:bg-emerald-100"
+                            : "border-slate-200 bg-slate-100 text-slate-600 hover:bg-slate-200"
+                            }`}
                           title="Click to toggle status"
                         >
                           <span
-                            className={`h-1.5 w-1.5 rounded-full ${
-                              user.status === "ACTIVE" ? "bg-emerald-700" : "bg-slate-400"
-                            }`}
+                            className={`h-1.5 w-1.5 rounded-full ${user.status === "ACTIVE" ? "bg-emerald-700" : "bg-slate-400"
+                              }`}
                           />
                           <span>{user.status === "ACTIVE" ? "Active" : "Inactive"}</span>
                         </button>

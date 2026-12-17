@@ -46,14 +46,14 @@ export function downloadPurchaseExcelTemplate(products: Product[]) {
     },
     ...(sample2 && sample2.sku !== sample1?.sku
       ? [
-          {
-            "SKU *": sample2.sku,
-            "Quantity *": 5,
-            "Unit Cost": Number(sample2.costPrice || 0),
-            Discount: 0,
-            "Tax Rate (%)": Number(sample2.taxRate ?? 8.25),
-          },
-        ]
+        {
+          "SKU *": sample2.sku,
+          "Quantity *": 5,
+          "Unit Cost": Number(sample2.costPrice || 0),
+          Discount: 0,
+          "Tax Rate (%)": Number(sample2.taxRate ?? 8.25),
+        },
+      ]
       : []),
   ];
 
@@ -179,7 +179,7 @@ export function PurchaseBulkUploadModal({
           setWarehouseId((prev) => prev || whRes.data![0].id);
         }
       })
-      .catch(() => {});
+      .catch(() => { });
   }, [isOpen]);
 
   const handleClose = () => {

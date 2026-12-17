@@ -42,12 +42,12 @@ export function downloadImportExcelTemplate(products: Product[]) {
     },
     ...(sample2 && sample2.sku !== sample1?.sku
       ? [
-          {
-            "SKU *": sample2.sku,
-            "Quantity *": 10,
-            "Unit Purchase Cost": Number(sample2.costPrice || 0),
-          },
-        ]
+        {
+          "SKU *": sample2.sku,
+          "Quantity *": 10,
+          "Unit Purchase Cost": Number(sample2.costPrice || 0),
+        },
+      ]
       : []),
   ];
 
@@ -159,7 +159,7 @@ export function ImportBulkUploadModal({
           setWarehouseId((prev) => prev || whRes.data![0].id);
         }
       })
-      .catch(() => {});
+      .catch(() => { });
   }, [isOpen]);
 
   const handleClose = () => {
@@ -271,14 +271,14 @@ export function ImportBulkUploadModal({
       const expenseHeads =
         extraNum > 0
           ? [
-              {
-                id: 1,
-                type: "FREIGHT",
-                description: "Freight & Customs Charges",
-                amount: extraNum,
-                allocationMethod,
-              },
-            ]
+            {
+              id: 1,
+              type: "FREIGHT",
+              description: "Freight & Customs Charges",
+              amount: extraNum,
+              allocationMethod,
+            },
+          ]
           : [];
 
       const res = await bulkCreateImportApi({
