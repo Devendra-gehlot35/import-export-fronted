@@ -38,7 +38,7 @@ export default async function RootLayout({
 
   return (
     <html lang="en" className={plusJakartaSans.variable}>
-      <body className={plusJakartaSans.className}>
+      <body className={plusJakartaSans.className} suppressHydrationWarning>
         <AuthProvider initialUser={initialUser}>{children}</AuthProvider>
       </body>
     </html>
