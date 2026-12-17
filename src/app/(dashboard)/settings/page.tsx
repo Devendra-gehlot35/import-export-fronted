@@ -598,7 +598,7 @@ export default function SettingsPage() {
                 {profile.ein || "84-2910394"}
               </p>
               <p className="text-xs text-[var(--muted)] truncate">
-                Sundara Furnishings LLC
+                Company Name
               </p>
             </div>
 
@@ -1084,7 +1084,7 @@ export default function SettingsPage() {
                 </label>
                 <input
                   type="email"
-                  placeholder="e.g. billing@sundarafurnishings.com"
+                  placeholder="e.g. billing@mail.com"
                   value={profile.email}
                   onChange={(e) => setProfile({ ...profile, email: e.target.value })}
                   className="form-input mt-1 h-8 text-xs py-1 px-3"

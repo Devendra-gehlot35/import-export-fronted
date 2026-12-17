@@ -32,7 +32,7 @@ export default function LoginPage() {
 
   // Auto-fills Administrator credentials
   const handleFillAdmin = () => {
-    setEmail("admin@sundarafurnishings.com");
+    setEmail("admin@mail.com");
     setPassword("Admin@123");
     setError(null);
   };
@@ -146,7 +146,7 @@ export default function LoginPage() {
             >
               <div>
                 <div className="text-xs font-bold text-slate-800">Admin (Company Name)</div>
-                <div className="text-[11px] text-slate-500 font-mono">admin@sundarafurnishings.com</div>
+                <div className="text-[11px] text-slate-500 font-mono">admin@mail.com</div>
               </div>
               <span className="text-[10px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-md">
                 Auto-Fill
@@ -182,7 +182,7 @@ export default function LoginPage() {
                   required
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="admin@sundarafurnishings.com"
+                  placeholder="admin@mail.com"
                   className="w-full rounded-xl border border-[#e3e9e6] bg-white py-2.5 pl-10 pr-3.5 text-sm text-[#18211d] placeholder:text-[#718078]/60 focus:border-[#176b52] focus:outline-none focus:ring-2 focus:ring-[#176b52]/10 transition-all"
                 />
               </div>
@@ -234,7 +234,7 @@ export default function LoginPage() {
                 </>
               ) : (
                 <>
-                  <span>Sign In to Sundara</span>
+                  <span>Sign In</span>
                   <ArrowRight size={16} />
                 </>
               )}
@@ -243,7 +243,7 @@ export default function LoginPage() {
 
           {/* Footer Assistance */}
           <div className="mt-8 border-t border-[#e3e9e6] pt-6 text-center text-xs text-[#718078]">
-            <p>Protected by Sundara Role-Based Access Control.</p>
+            <p>Protected by Role-Based Access Control.</p>
             <p className="mt-1 text-[11px] text-[#718078]/80">
               Need access? Contact system administrator at IT support.
             </p>

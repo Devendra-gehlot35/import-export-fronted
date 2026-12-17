@@ -35,7 +35,7 @@ export function Header({
     lastName: user?.name ? user.name.split(" ").slice(1).join(" ") : "User",
     contactNumber: "+1 (704) 555-0199",
     role: user?.roleTitle || (user?.role === "ADMIN" ? "Administrator" : "Staff"),
-    email: user?.email || "admin@sundarafurnishings.com"
+    email: user?.email || "admin@mail.com"
   });
 
   useEffect(() => {

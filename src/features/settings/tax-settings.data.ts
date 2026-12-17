@@ -89,12 +89,12 @@ export const defaultPaymentTerms: PaymentTerm[] = [
 ];
 
 export const defaultCompanyProfile: CompanyProfile = {
-  name: "Sundara Furnishings LLC",
+  name: "Company Name",
   logoUrl: "/logo.png",
   ein: "84-2910394",
   address: "4820 South Blvd, Charlotte, NC 28217",
   phone: "+1 (704) 555-0199",
-  email: "billing@sundarafurnishings.com",
+  email: "admin@mail.com",
 };
 
 const TAX_STORAGE_KEY = "sundara_tax_settings_v3";

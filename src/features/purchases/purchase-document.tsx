@@ -39,7 +39,7 @@ export function PurchaseDocument({ purchase }: PurchaseDocumentProps) {
           <div className="flex items-center gap-3">
             <Image
               src="/logo.png"
-              alt="Sundara Furnishings"
+              alt="Company Logo"
               width={150}
               height={45}
               priority
@@ -47,9 +47,9 @@ export function PurchaseDocument({ purchase }: PurchaseDocumentProps) {
             />
           </div>
           <div className="mt-2 text-[11px] leading-4 text-slate-500">
-            <p className="font-semibold text-slate-700">Sundara Furnishings LLC</p>
+            <p className="font-semibold text-slate-700">Company Name</p>
             <p>4800 E 48th Ave, Suite 200 • Denver, CO 80216</p>
-            <p>Phone: (303) 555-0190 • procurement@sundarafurnishings.com</p>
+            <p>Phone: (303) 555-0190 • admin@mail.com</p>
           </div>
         </div>
 
@@ -138,7 +138,7 @@ export function PurchaseDocument({ purchase }: PurchaseDocumentProps) {
             {purchase.warehouseName}
           </p>
           <p className="text-slate-600 text-[11px]">
-            Sundara Furnishings Inventory Receiving Dock
+            Company Inventory Receiving Dock
           </p>
           {warehouse?.address && (
             <p className="mt-1 text-slate-600 text-[11px] leading-relaxed">
@@ -322,7 +322,7 @@ export function PurchaseDocument({ purchase }: PurchaseDocumentProps) {
 
       {/* Footer */}
       <div className="mt-6 border-t border-slate-200 pt-3 text-center text-[10px] text-slate-400">
-        <p>Sundara Furnishings LLC • Procurement & Supply Chain Management • Denver CDC</p>
+        <p>Company Name • Procurement & Supply Chain Management</p>
       </div>
     </div>
   );

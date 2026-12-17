@@ -56,26 +56,26 @@ export async function downloadPurchasePdf(purchase: Purchase): Promise<void> {
       doc.setFont("helvetica", "bold");
       doc.setFontSize(14);
       doc.setTextColor(15, 23, 42);
-      doc.text("Sundara Furnishings", 14, 18);
+      doc.text("Company Name", 14, 18);
     }
   } else {
     doc.setFont("helvetica", "bold");
     doc.setFontSize(14);
     doc.setTextColor(15, 23, 42);
-    doc.text("Sundara Furnishings", 14, 18);
+    doc.text("Company Name", 14, 18);
   }
 
   // Company Details (left)
   doc.setFont("helvetica", "bold");
   doc.setFontSize(8.5);
   doc.setTextColor(30, 41, 59);
-  doc.text("Sundara Furnishings LLC", 14, 32.5);
+  doc.text("Company Name", 14, 32.5);
 
   doc.setFont("helvetica", "normal");
   doc.setFontSize(7.5);
   doc.setTextColor(100, 116, 139);
   doc.text("4800 E 48th Ave, Suite 200 • Denver, CO 80216", 14, 36.5);
-  doc.text("Phone: (303) 555-0190 • procurement@sundarafurnishings.com", 14, 40.5);
+  doc.text("Phone: (303) 555-0190 • admin@mail.com", 14, 40.5);
 
   // Document Title & Meta (right)
   doc.setFont("helvetica", "bold");
@@ -172,7 +172,7 @@ export async function downloadPurchasePdf(purchase: Purchase): Promise<void> {
   doc.setFontSize(7.5);
   doc.setTextColor(71, 85, 105);
   let rightY = 63;
-  doc.text("Sundara Furnishings Inventory Receiving Dock", rightX, rightY);
+  doc.text("Company Inventory Receiving Dock", rightX, rightY);
   rightY += 3.8;
 
   if (warehouse?.address) {
@@ -346,7 +346,7 @@ export async function downloadPurchasePdf(purchase: Purchase): Promise<void> {
   doc.setFontSize(7);
   doc.setTextColor(148, 163, 184);
   doc.text(
-    "Sundara Furnishings LLC • Procurement & Supply Chain Management • Denver CDC",
+    "Company Name • Procurement & Supply Chain Management",
     105,
     286,
     { align: "center" },
@@ -386,26 +386,26 @@ export async function downloadInvoicePdf(invoice: Invoice): Promise<void> {
       doc.setFont("helvetica", "bold");
       doc.setFontSize(14);
       doc.setTextColor(15, 23, 42);
-      doc.text("Sundara Furnishings", 14, 18);
+      doc.text("Company Name", 14, 18);
     }
   } else {
     doc.setFont("helvetica", "bold");
     doc.setFontSize(14);
     doc.setTextColor(15, 23, 42);
-    doc.text("Sundara Furnishings", 14, 18);
+    doc.text("Company Name", 14, 18);
   }
 
   // Company Details (left)
   doc.setFont("helvetica", "bold");
   doc.setFontSize(8.5);
   doc.setTextColor(30, 41, 59);
-  doc.text("Sundara Furnishings LLC", 14, 32.5);
+  doc.text("Company Name", 14, 32.5);
 
   doc.setFont("helvetica", "normal");
   doc.setFontSize(7.5);
   doc.setTextColor(100, 116, 139);
   doc.text("4800 E 48th Ave, Suite 200 • Denver, CO 80216", 14, 36.5);
-  doc.text("Phone: (303) 555-0190 • billing@sundarafurnishings.com", 14, 40.5);
+  doc.text("Phone: (303) 555-0190 • admin@mail.com", 14, 40.5);
 
   // Document Title & Meta (right)
   doc.setFont("helvetica", "bold");
@@ -651,7 +651,7 @@ export async function downloadInvoicePdf(invoice: Invoice): Promise<void> {
   doc.setFontSize(7);
   doc.setTextColor(148, 163, 184);
   doc.text(
-    "Thank you for partnering with Sundara Furnishings LLC • Modern Handcrafted Furniture",
+    "Thank you for partnering with Company Name",
     105,
     286,
     { align: "center" },

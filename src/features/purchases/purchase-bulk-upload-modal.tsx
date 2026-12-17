@@ -103,7 +103,7 @@ export function downloadPurchaseExcelTemplate(products: Product[]) {
     XLSX.utils.book_append_sheet(wb, wsCatalog, "Catalog SKUs");
   }
 
-  XLSX.writeFile(wb, "Sundara_PO_Bulk_Template.xlsx");
+  XLSX.writeFile(wb, "PO_Bulk_Template.xlsx");
 }
 
 function normalizeHeader(header: string): string {

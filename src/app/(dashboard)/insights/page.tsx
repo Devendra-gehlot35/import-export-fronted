@@ -361,7 +361,7 @@ export default function InsightsPage() {
                 <InfoTooltip content="Aggregated gross sales volume and share per product category based on fulfilled orders." />
               </div>
               <p className="text-xs text-[var(--muted)]">
-                Color-coded revenue breakdown across Sundara product segments.
+                Color-coded revenue breakdown across product segments.
               </p>
             </div>
           </div>

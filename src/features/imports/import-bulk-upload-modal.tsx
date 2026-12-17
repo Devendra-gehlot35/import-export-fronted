@@ -84,7 +84,7 @@ export function downloadImportExcelTemplate(products: Product[]) {
     XLSX.utils.book_append_sheet(wb, wsCatalog, "Catalog SKUs");
   }
 
-  XLSX.writeFile(wb, "Sundara_Import_Bulk_Template.xlsx");
+  XLSX.writeFile(wb, "Import_Bulk_Template.xlsx");
 }
 
 function normalizeHeader(header: string): string {

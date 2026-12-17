@@ -135,7 +135,7 @@ export default function ReportsDashboardPage() {
 
   // Real CSV Export Function
   const handleExportCSV = () => {
-    const filename = `Sundara_${activeTab.toUpperCase()}_Report_${timeRange}_${new Date().toISOString().slice(0, 10)}.csv`;
+    const filename = `${activeTab.toUpperCase()}_Report_${timeRange}_${new Date().toISOString().slice(0, 10)}.csv`;
     let headers: string[] = [];
     let rows: (string | number)[][] = [];
 

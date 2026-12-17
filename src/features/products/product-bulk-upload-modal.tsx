@@ -135,7 +135,7 @@ export function downloadProductExcelTemplate(categories: Category[]) {
     XLSX.utils.book_append_sheet(wb, wsCats, "Available Categories");
   }
 
-  XLSX.writeFile(wb, "Sundara_Products_Bulk_Template.xlsx");
+  XLSX.writeFile(wb, "Products_Bulk_Template.xlsx");
 }
 
 function normalizeHeader(header: string): string {

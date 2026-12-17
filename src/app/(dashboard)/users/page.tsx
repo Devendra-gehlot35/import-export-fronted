@@ -96,7 +96,7 @@ export default function UserManagementPage() {
 
       if (uRes.success && uRes.data) {
         const staffUsers = uRes.data.filter(
-          (u) => u.email?.toLowerCase() !== "admin@sundarafurnishings.com"
+          (u) => u.email?.toLowerCase() !== "admin@mail.com"
         );
         setUsers(staffUsers);
         if (uRes.kpi) setKpi(uRes.kpi);
@@ -141,7 +141,7 @@ export default function UserManagementPage() {
     setFormName("");
     setFormMobile("+1 (704) 555-");
     setFormEmail("");
-    setFormPassword("Sundara@2026!");
+    setFormPassword("Admin@2026!");
     setShowPassword(false);
     setFormRoleId(roles[1]?.id || roles[0]?.id || "");
     setFormStatus("ACTIVE");
@@ -270,7 +270,7 @@ export default function UserManagementPage() {
           name: formName.trim(),
           mobile: formMobile.trim() || "+1 (704) 555-0100",
           email: formEmail.trim(),
-          password: formPassword.trim() || "Sundara@2026!",
+          password: formPassword.trim() || "Admin@2026!",
           role: selectedRole?.name,
           roleId: selectedRole?.id || "role-employee",
           status: formStatus,
@@ -888,7 +888,7 @@ export default function UserManagementPage() {
                   <input
                     type="email"
                     required
-                    placeholder="aarav@sundarafurnishings.com"
+                    placeholder="user@mail.com"
                     value={formEmail}
                     onChange={(e) => setFormEmail(e.target.value)}
                     className="form-input mt-1 text-xs"
